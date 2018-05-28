@@ -12,7 +12,7 @@ This page details a summary of the activities undertaken for each week.
   * [node_api](https://github.com/nodejs/node/blob/master/src/node_api.h) (C lib) vs [node-addon-api](https://github.com/nodejs/node-addon-api) (C++ lib)
   * [libvirt-python's](https://github.com/libvirt/libvirt-python) client API
   * [node-libvirt's](https://github.com/hooklift/node-libvirt) client API
-* [94e6131](https://github.com/RamyElkest/libvirt-node/commit/94e61312ebf3897136858c8e6cc3edc5843c127a): Added manual bindings for `virConnect`, `virDomainLookupByName`, `virDomainGetID`
+* [94e6131](https://github.com/RamyElkest/libvirt-node/commit/94e61312ebf3897136858c8e6cc3edc5843c127a): Added manual bindings for `virConnect`, `virDomainLookupByName`, `virDomainGetID` following libvirt-python's API style
 
 ***
 
