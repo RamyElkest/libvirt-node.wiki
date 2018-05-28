@@ -1,5 +1,3 @@
-# GSoC 18 Weekly Updates
-
 This page details a summary of the activities undertaken for each week.
 
 ***
