@@ -2,6 +2,11 @@ This page details a summary of the activities undertaken for each week.
 
 ***
 
+### Week 3 (May 28)
+
+
+***
+
 ### Week 2 (May 21)
 * Deeper look into:
   * [node_api](https://github.com/nodejs/node/blob/master/src/node_api.h) (C lib) vs [node-addon-api](https://github.com/nodejs/node-addon-api) (C++ lib)
