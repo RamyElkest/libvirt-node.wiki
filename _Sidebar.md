@@ -1,1 +1,0 @@
-[NodeJS-Binding-API](https://github.com/RamyElkest/libvirt-node/wiki/Design-Decisions:-NodeJS-Binding-API)
