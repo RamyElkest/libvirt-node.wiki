@@ -2,8 +2,17 @@ This page details a summary of the activities undertaken for each week.
 
 ***
 
-### Week 3 (May 28)
+### Week 4 (June 4)
 
+***
+
+### Week 3 (May 28)
+* Defined [an initial list proposal](https://github.com/RamyElkest/libvirt-node/issues/4) of the minimal manual bindings needed before starting with the generator.
+  * Covers the creation of each libvirt "class" (apart from secret, stream, and event)
+  * Attempts to cover **some** non uniform cases
+* Updated pull request for our [initial manual bindings](https://github.com/RamyElkest/libvirt-node/pull/1), getting us slightly closer to the target template.
+* Created [proof of concept](https://github.com/RamyElkest/libvirt-node/pull/2) for defining the js interface using the napi API
+* [Design Decisions: NodeJS Binding API](https://github.com/RamyElkest/libvirt-node/wiki/Design-Decisions:-NodeJS-Binding-API)
 
 ***
 
