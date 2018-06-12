@@ -2,7 +2,22 @@ This page details a summary of the activities undertaken for each week.
 
 ***
 
+### Week 5 (June 11)
+
+***
+
 ### Week 4 (June 4)
+* Created a [PR](https://github.com/RamyElkest/libvirt-node/pull/5) to create generation infrastructure, this includes
+  * A generator script that (for now) just outputs the previous manual code to files
+  * A bunch of npm scripts to:
+    * check libvirt version / api xmls / etc.
+    * run the generate script
+    * install and test
+  * a makefile to wrap the npm scripts
+* Created [proof of concept](https://github.com/RamyElkest/libvirt-node/pull/6) for defining js interface using node-addon-api (wrapping c++ objects).
+  * My main aim was to highlight that we can arrive to something like [this](https://github.com/hooklift/node-libvirt/blob/master/src/domain.cc#L432) where with a bit of framework forwarding calls is a(n easily generatable) one liner
+  * However I still stand by our decision to expose the API as a JS API. I think we're now in a good position to fill out the JS vs. C(++) API design decision
+* I tried to get in touch with the node-libvirt contributors in hope to schedule a few minutes to discuss any difficulties/hacks they had etc. however no response just yet.
 
 ***
 
