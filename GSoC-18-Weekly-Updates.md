@@ -15,6 +15,7 @@ This page details a summary of the activities undertaken for each week.
 * Created [travis CI](https://github.com/RamyElkest/libvirt-node/pull/7) to run on PRs
 * Opened PR for initial [Override and manual infrastructure](https://github.com/RamyElkest/libvirt-node/pull/8) to enable overridding generated functions (although we don't have the generated stubs yet)
 * Committed manual implementation of `virConnectClose` and partial `virConnectRegisterCloseCallback` (but still requires some work before PR)..
+* (Started work on API parser, but nothing useful yet)
 
 
 ***
