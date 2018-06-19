@@ -2,7 +2,20 @@ This page details a summary of the activities undertaken for each week.
 
 ***
 
+### Week 6 (June 18)
+
+
+***
+
 ### Week 5 (June 11)
+* Repository (branch) cleanup to move things along
+  * Merged [PR1 Initial_code](https://github.com/RamyElkest/libvirt-node/pull/1) into master
+  * Merged [PR5 generator](https://github.com/RamyElkest/libvirt-node/pull/5) into master after resolving conflicts
+  * Closed [PR2](https://github.com/RamyElkest/libvirt-node/pull/2) and [PR6](https://github.com/RamyElkest/libvirt-node/pull/6) proof of concepts
+* Created [travis CI](https://github.com/RamyElkest/libvirt-node/pull/7) to run on PRs
+* Opened PR for initial [Override and manual infrastructure](https://github.com/RamyElkest/libvirt-node/pull/8) to enable overridding generated functions (although we don't have the generated stubs yet)
+* Committed manual implementation of `virConnectClose` and partial `virConnectRegisterCloseCallback` (but still requires some work before PR)..
+
 
 ***
 
