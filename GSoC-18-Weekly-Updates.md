@@ -3,7 +3,7 @@ This page details a summary of the activities undertaken for each week.
 ***
 
 ### Week 6 (June 18)
-
+* (delayed -- to come soon)
 
 ***
 
