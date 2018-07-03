@@ -2,10 +2,6 @@ This page details a summary of the activities undertaken for each week.
 
 ***
 
-### Week 8 (July 2)
-
-***
-
 ### Week 7 (June 25)
 
 * Refactoring generators
