@@ -2,7 +2,20 @@ This page details a summary of the activities undertaken for each week.
 
 ***
 
+### Week 8 (July 2)
+
+***
+
 ### Week 7 (June 25)
+
+* Refactoring generators
+* Following functions are now generated
+  * virConnectOpen
+  * virConnectClose
+  * virDomainLookupByName
+  * virDomainGetID
+  * virDomainGetURI
+ * More to follow -- PR to come on Wednesday
 
 ***
 
