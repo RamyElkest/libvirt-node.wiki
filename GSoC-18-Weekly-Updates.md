@@ -2,7 +2,16 @@ This page details a summary of the activities undertaken for each week.
 
 ***
 
+### Week 10 (July 16)
+
+***
+
 ### Week 9 (July 9)
+
+* Following from last week's [Adding e2e generation for primitive types](https://github.com/RamyElkest/libvirt-node/pull/15) we [added support for most **primitive** virDomain functions](https://github.com/RamyElkest/libvirt-node/pull/15/commits/6c15f57d2716d87cae3261e99ed78f158d8a2005) (untested)
+* [Added npm script to clang-format generated files](https://github.com/RamyElkest/libvirt-node/pull/20)
+* [Added generation of wrapper objects](https://github.com/RamyElkest/libvirt-node/pull/19)
+* https://repl.it/@relkest/libvirt-node-eventemitter communications sample for upcoming refactoring
 
 ***
 
@@ -10,14 +19,14 @@ This page details a summary of the activities undertaken for each week.
 
 * This week brings an important milestone -- End to End generation (js + C header + C impl + napi export)
   * Example highlighted using [`virDomainGetVcpusFlags`](https://github.com/RamyElkest/libvirt-node/pull/15/commits/14df7415b7eb688f7fc58aaf1b92a19b9718ab05)
-* [PR15](https://github.com/RamyElkest/libvirt-node/pull/15) adds support for generating wrappers and napi exports
+* [Adding e2e generation for primitive types](https://github.com/RamyElkest/libvirt-node/pull/15) adds support for generating wrappers and napi exports
 
 ***
 
 ### Week 7 (June 25)
 
 * Refactoring generators
-* Following functions are now generated using the parser and a whitelist with [PR14](https://github.com/RamyElkest/libvirt-node/pull/14)
+* Following functions are now generated using the parser and a whitelist with [Generating most manual functions](https://github.com/RamyElkest/libvirt-node/pull/14)
   * `virConnectOpen`
   * `virConnectClose`
   * `virDomainLookupByName`
