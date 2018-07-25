@@ -18,7 +18,7 @@
 - [ ] Generate function doc
 - [ ] Generator unit tests
 - [ ] Support `vir.*ListAll.*`
-- [ ] Support `vir.*Callback`
+- [ ] (Support `vir.*Callback`)
 
 ### Infrastructure
 - [X] Setup `generator.js` insfrastructure based on libvirt-python (linked to build system)
