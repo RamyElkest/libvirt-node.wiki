@@ -5,12 +5,12 @@ In this document we a high level view of the processes involved.
 
 ### Overview
 
-1. Entry script [Main](#Main)
-2. Using the [Parser](#Parser) to get a JSON representation of the xml api, Main initialises the dispatcher
-3. `Dispatcher` assigns each entity to a file descriptor.
-4. `Descriptor` files emit an event for the required content.
-5. `Generators` handle events emitted for content.
-6. `Dispatcher` closes the descriptors which ultimately write to disk.
+1. Entry script [Main](#main)
+2. Using the [Parser](#parser) to get a JSON representation of the xml api, Main initialises the dispatcher
+3. [Dispatcher](#dispatcher) assigns each entity to a file descriptor.
+4. [Descriptor](#descriptor) files emit an event for the required content.
+5. [Generators](#generators) handle events emitted for content.
+6. [Dispatcher](#descriptor) closes the descriptors which ultimately write to disk.
 
 ### Main
 `main.js` is the entry script for our generator.
