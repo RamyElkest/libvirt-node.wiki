@@ -1,8 +1,12 @@
 This page details a summary of the activities undertaken for each week.
 
 ***
-### Week 11 (July 23)
-### Week 10 (July 16)
+
+### Week 12 (July 30)
+
+***
+
+### Week 10 (July 16) & Week 11 (July 23)
 
 * Major refactoring to allow:
   * Adding file dependencies at runtime
