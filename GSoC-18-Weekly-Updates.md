@@ -1,8 +1,15 @@
 This page details a summary of the activities undertaken for each week.
 
 ***
-
+### Week 11 (July 23)
 ### Week 10 (July 16)
+
+* Major refactoring to allow:
+  * Adding file dependencies at runtime
+  * Adding ability to override default generators (and manual implementations)
+  * Adding support to generate library level functions (eg. libvirt.open, etc.)
+  * Adding support to generated enums at library level
+* Started [Architecture documentation](https://github.com/RamyElkest/libvirt-node/wiki/Architecture)
 
 ***
 
