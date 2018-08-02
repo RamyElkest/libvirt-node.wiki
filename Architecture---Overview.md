@@ -34,7 +34,7 @@ In this document we a high level view of the processes involved.
       "libvirt-storage-vol",
       "libvirt-stream",
     ];
-```
+    ```
 
 ### Dispatcher
 `dispatcher.js` dispatches api entities (eg. functions/enums) to the respective descriptor.
@@ -52,6 +52,7 @@ There are four types of descriptors:
 * `WrapperDescriptor`: Represents an interface file
 * `ExportDescriptor`: Represents an exports binding implementation file
 
+Responsibilities:
 * Defines the output file attributes (eg. structure, name, location, etc.)
 * Emits an event to retrieve the content for its api entity
 * Flushes the data to a file upon closing the descriptor
@@ -59,17 +60,18 @@ There are four types of descriptors:
 ### Emitters
 `emitters.js` is a "custom" event emitter.
 
+There are four types of emitters:
+* `impl_emitter`
+* `header_emitter`
+* `wrapper_emitter`
+* `export_emitter`
+
 Special properties:
 * Allows RegExp names
 * Callback results returned to the emitter (synchronous)
 * Provides a default handler registration
 * Throws if event is unhandled
 
-There are four types of emitters:
-* `impl_emitter`
-* `header_emitter`
-* `wrapper_emitter`
-* `export_emitter`
 
 ### Generators
 `generators/` contains event handlers that return the actual generated code
