@@ -8,7 +8,7 @@ This page details a summary of the activities undertaken for each week.
 
 ### Week 10 (July 16) & Week 11 (July 23)
 
-* Major refactoring to allow:
+* [Major refactoring](https://github.com/RamyElkest/libvirt-node/pull/21) to allow:
   * Adding file dependencies at runtime
   * Adding ability to override default generators (and manual implementations)
   * Adding support to generate library level functions (eg. libvirt.open, etc.)
