@@ -24,7 +24,7 @@
 - [X] Add run clang-format on generated files
 - [ ] Introduce mocha for testing
 - [ ] Integrate jsdoc
-- [ ] Create `santiytest.js` for our API coverage
+- [X] Create `santiytest.js` for our API coverage
 
 ### Documentation
 - [ ] Overall Code Architecture
