@@ -3,6 +3,7 @@ This page details a summary of the activities undertaken for each week.
 ***
 
 ### Week 12 (July 30)
+* [Added sanitytest.js](https://github.com/RamyElkest/libvirt-node/pull/23) to track implemented function count
 
 ***
 
