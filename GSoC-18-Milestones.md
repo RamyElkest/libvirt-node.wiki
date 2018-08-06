@@ -11,8 +11,8 @@
 - [X] Generate minimal API list manually
 - [ ] Generate function doc
 - [X] Generate all wrappers
-- [ ] Generate all enums
-- [ ] Support ListAll functions
+- [X] Generate all enums
+- [X] Support ListAll functions
 - [ ] Support Callbacks
 - [ ] Support Events
 - [ ] Support TypedParams
