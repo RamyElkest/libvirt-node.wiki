@@ -16,7 +16,7 @@
 - [ ] Support Callbacks
 - [ ] Support Events
 - [ ] Support TypedParams
-- [ ] Minimise santiytest failures
+- [ ] Minimise [pending failures](https://github.com/RamyElkest/libvirt-node/wiki/Function-argument-types-pending-implementation)
 
 ### Infrastructure
 - [X] Setup Makefile
