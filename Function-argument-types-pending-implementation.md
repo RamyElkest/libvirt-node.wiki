@@ -1,0 +1,51 @@
+- `void`
+- `void *`
+- `char ** *`
+- `char ** const`
+- `char **`
+- `const char **`
+- `const unsigned char *`
+- `int *`
+- `long long *`
+- `size_t *`
+- `size_t`
+- `unsigned char *`
+- `unsigned char **`
+- `unsigned int *`
+- `unsigned long *`
+- `unsigned long long *`
+- `virConnectAuthPtr`
+- `virConnectCloseFunc`
+- `virDomainBlockInfoPtr`
+- `virDomainBlockJobInfoPtr`
+- `virDomainBlockStatsPtr`
+- `virDomainControlInfoPtr`
+- `virDomainDiskErrorPtr`
+- `virDomainFSInfoPtr **`
+- `virDomainFSInfoPtr`
+- `virDomainInfoPtr`
+- `virDomainInterfacePtr **`
+- `virDomainInterfacePtr`
+- `virDomainInterfaceStatsPtr`
+- `virDomainIOThreadInfoPtr **`
+- `virDomainIOThreadInfoPtr`
+- `virDomainJobInfoPtr`
+- `virDomainMemoryStatPtr`
+- `virDomainPtr *`
+- `virDomainStatsRecordPtr *`
+- `virDomainStatsRecordPtr **`
+- `virErrorPtr`
+- `virEventAddHandleFunc`
+- `virNetworkDHCPLeasePtr **`
+- `virNetworkDHCPLeasePtr`
+- `virNodeCPUStatsPtr`
+- `virNodeInfoPtr`
+- `virNodeMemoryStatsPtr`
+- `virSecurityLabelPtr *`
+- `virSecurityModelPtr`
+- `virStoragePoolInfoPtr`
+- `virStorageVolInfoPtr`
+- `virStreamSinkFunc`
+- `virStreamSourceFunc`
+- `virTypedParameterPtr *`
+- `virTypedParameterPtr`
