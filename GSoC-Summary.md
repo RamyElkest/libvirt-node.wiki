@@ -124,10 +124,10 @@ I've included it here for convenience
 > * Created [GSoC Summary](https://github.com/RamyElkest/libvirt-node/wiki/GSoC-Summary) for final submission.
 
 ## Final Deliverable
-[The gsoc18 branch](https://github.com/RamyElkest/libvirt-node/tree/gsoc18) represents the frozen snapshot of the final deliverable for GSoC18.
+[The gsoc18 branch](https://github.com/RamyElkest/libvirt-node/tree/gsoc18) represents a frozen snapshot of the final deliverable for GSoC18.
 
 ## What's pending
-Although a solid step in the right direction, there's still plenty to be done for this repository.
+Although this is a solid step in the right direction, there's still plenty to be done for this project.
 * sanitytest.js currently reports ~65% of functions have been generated. We need more work to get this closer to 100%.
 * [Issues](https://github.com/RamyElkest/libvirt-node/issues) that have been raised which need to be addressed.
 * It would be good to get it battle-tested before hitting `v1.0.0`. Through additional tests and additional users.
