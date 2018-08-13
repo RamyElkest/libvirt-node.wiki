@@ -1,1 +1,0 @@
-[Overview](https://github.com/RamyElkest/libvirt-node/wiki/Architecture---Overview)
