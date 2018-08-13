@@ -129,5 +129,6 @@ I've included it here for convenience
 ## What's pending
 Although a solid step in the right direction, there's still plenty to be done for this repository.
 * sanitytest.js currently reports ~65% of functions have been generated. We need more work to get this closer to 100%.
-* [issues](https://github.com/RamyElkest/libvirt-node/issues) that have been raised which need to be addressed.
+* [Issues](https://github.com/RamyElkest/libvirt-node/issues) that have been raised which need to be addressed.
+* It would be good to get it battle-tested before hitting `v1.0.0`. Through additional tests and additional users.
 * The [milestones](https://github.com/RamyElkest/libvirt-node/wiki/GSoC-18-Milestones) page highlights some potentially beneficial future improvements like an async API and typescript interface definitions.
