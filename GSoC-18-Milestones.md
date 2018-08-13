@@ -4,7 +4,8 @@
 - [X] Create github project
 - [X] Define minimal API list `[virConnectOpen, virDomainLookupByName]`
 - [X] Set up `LICENSE.md`
-- [ ] Set up `README.md`
+- [X] Set up `README.md`
+- [ ] Set up `DEVELOPMENT.md`
 
 ### Generator
 - [X] Implement minimal API list manually
@@ -22,7 +23,7 @@
 - [X] Setup Makefile
 - [X] Setup continuous integration (travis)
 - [X] Add run clang-format on generated files
-- [ ] Introduce mocha for testing
+- [X] Introduce mocha for testing
 - [ ] Integrate jsdoc
 - [X] Create `santiytest.js` for our API coverage
 
@@ -33,3 +34,4 @@
 
 ### Future
 - [ ] Expose Async version for all interfaces
+- [ ] Add typescript support to the interfaces
