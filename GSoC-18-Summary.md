@@ -121,7 +121,7 @@ I've included it here for convenience
 > * Added [README.md](https://github.com/RamyElkest/libvirt-node/blob/master/README.md)
 > * [Migrated tests to mocha and added some for reference](https://github.com/RamyElkest/libvirt-node/pull/28)
 > * Published [libvirt-node](https://www.npmjs.com/package/libvirt-node) on npm!
-> * Created [GSoC Summary](https://github.com/RamyElkest/libvirt-node/wiki/GSoC-Summary) for final submission.
+> * Created [GSoC Summary](https://github.com/RamyElkest/libvirt-node/wiki/GSoC-18-Summary) for final submission.
 
 ## Final Deliverable
 [The gsoc18 branch](https://github.com/RamyElkest/libvirt-node/tree/gsoc18) represents a frozen snapshot of the final deliverable for GSoC18.
