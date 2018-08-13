@@ -1,13 +1,12 @@
 ## Introduction
-In April 2018 I was accepted as part of the [Google Summer of Code](https://summerofcode.withgoogle.com) program to work with libvirt on generating nodejs bindings for the C libvirt API (see [here](https://summerofcode.withgoogle.com/projects/#6256462590902272) for more details).
+In April 2018 I was accepted as part of the [Google Summer of Code](https://summerofcode.withgoogle.com) program to work with libvirt on generating nodejs bindings for the C libvirt API based on libvirt's exported API XML (see [here](https://wiki.libvirt.org/page/Google_Summer_of_Code_Ideas#libvirt_bindings_for_node.js) and [here](https://summerofcode.withgoogle.com/projects/#6256462590902272) for more details).
 
-With Martin Kletzander and Erik Skultety as my mentors, I've worked over the following three months on [this repository](https://github.com/RamyElkest/libvirt-node) to aiming for our goal.
+With Martin Kletzander and Erik Skultety as my mentors, I've worked over the following three months on [this repository](https://github.com/RamyElkest/libvirt-node) aiming for our goal.
 
 ## Weekly updates
 Weekly updates (including what was done and links to PRs) can be found [here](https://github.com/RamyElkest/libvirt-node/wiki/GSoC-18-Weekly-Updates). (thanks to a suggestion by mentors).
 
 I've included it here for convenience
-
 
 > ### Week 1 (May 14)
 > * Created [a trello board](https://trello.com/b/QmWiRtZ5/libvirt-node)
@@ -123,12 +122,23 @@ I've included it here for convenience
 > * Published [libvirt-node](https://www.npmjs.com/package/libvirt-node) on npm!
 > * Created [GSoC Summary](https://github.com/RamyElkest/libvirt-node/wiki/GSoC-18-Summary) for final submission.
 
-## Final Deliverable
+## Current State / GSoC Deliverable
 [The gsoc18 branch](https://github.com/RamyElkest/libvirt-node/tree/gsoc18) represents a frozen snapshot of the final deliverable for GSoC18.
+
+On a high level what has been done:
+* Some [initial research](https://github.com/RamyElkest/libvirt-node/wiki/Design-Decisions:-NodeJS-Binding-API) to decide on the direction to move in
+* A build system (Make integrated with npm) that checks libvirt dependencies, compiles, runs tests, etc.
+* Continuous integration on travis-ci to validate builds / pull requires
+* sanitytest.js to report the API coverage
+* Framework in place to easily override default implementation with a handwritten one
+* We generate all enums at library level (similar to libvirt-python)
+* We generate all libvirt functions that use ~primitive types (eg. `int`, `const char *`) or one of the generated types eg. (`virInterface`)
+
 
 ## What's pending
 Although this is a solid step in the right direction, there's still plenty to be done for this project.
 * sanitytest.js currently reports ~65% of functions have been generated. We need more work to get this closer to 100%.
-* [Issues](https://github.com/RamyElkest/libvirt-node/issues) that have been raised which need to be addressed.
+* Tested support for lxc and qemu APIs: The APIs are parsed and processed but not generated as the focus was on libvirt-api (should reuse most things).
+* [Issues](https://github.com/RamyElkest/libvirt-node/issues) that have been raised need to be addressed.
 * It would be good to get it battle-tested before hitting `v1.0.0`. Through additional tests and additional users.
-* The [milestones](https://github.com/RamyElkest/libvirt-node/wiki/GSoC-18-Milestones) page highlights some potentially beneficial future improvements like an async API and typescript interface definitions.
+* Some potentially beneficial future improvements like an Async API and typescript interface definitions.
