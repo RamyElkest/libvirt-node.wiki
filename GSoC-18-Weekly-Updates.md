@@ -2,7 +2,7 @@ This page details a summary of the activities undertaken for each week.
 
 ***
 
-### Week 12 (Aug 6)
+### Final Week (Aug 6)
 * Added [README.md](https://github.com/RamyElkest/libvirt-node/blob/master/README.md)
 * [Migrated tests to mocha and added some for reference](https://github.com/RamyElkest/libvirt-node/pull/28)
 * Published [libvirt-node](https://www.npmjs.com/package/libvirt-node) on npm!
