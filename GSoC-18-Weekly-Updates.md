@@ -59,7 +59,7 @@ This page details a summary of the activities undertaken for each week.
 ***
 
 ### Week 6 (June 18)
-* Created [Parser/Generator rough prototype](https://github.com/RamyElkest/libvirt-node/compare/parser?expand=1)
+* Created [Parser/Generator rough prototype](https://github.com/RamyElkest/libvirt-node/pull/9/commits/2eff1646f04be27e6e7afc460da006c46349fbd0)
   * We're able to generate virConnectOpen
     * pending one small (expected) issue: generalising checking for error returned from libvirt (be it null pointer or eg. -1)
 * Created [partial virConnectRegisterCloseCallback implementation](https://github.com/RamyElkest/libvirt-node/commit/bd97011f61c300052972a07bcdef78ce247181b8) pending some clarification on usage.
