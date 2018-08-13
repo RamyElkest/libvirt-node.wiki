@@ -5,7 +5,7 @@
 - [X] Define minimal API list `[virConnectOpen, virDomainLookupByName]`
 - [X] Set up `LICENSE.md`
 - [X] Set up `README.md`
-- [ ] Set up `DEVELOPMENT.md`
+- [X] Set up `DEVELOPMENT.md`
 
 ### Generator
 - [X] Implement minimal API list manually
@@ -14,9 +14,6 @@
 - [X] Generate all wrappers
 - [X] Generate all enums
 - [X] Support ListAll functions
-- [ ] Support Callbacks
-- [ ] Support Events
-- [ ] Support TypedParams
 - [ ] Minimise [pending failures](https://github.com/RamyElkest/libvirt-node/wiki/Function-argument-types-pending-implementation)
 
 ### Infrastructure
@@ -28,9 +25,8 @@
 - [X] Create `santiytest.js` for our API coverage
 
 ### Documentation
-- [ ] Overall Code Architecture
-  - [X] Overview
-- [ ] Build System Architecture
+- [X] Overall Code Architecture
+- [X] Build System Architecture
 
 ### Future
 - [ ] Expose Async version for all interfaces
