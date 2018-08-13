@@ -130,7 +130,7 @@ On a high level what has been done:
 * A build system (Make integrated with npm) that checks libvirt dependencies, compiles, runs tests, etc.
 * Continuous integration on travis-ci to validate builds / pull requests
 * sanitytest.js to report the API coverage
-* Framework in place to easily override default implementation with a handwritten one
+* Framework in place to easily override default implementations with a handwritten one
 * Generation of all enums at library level (similar to libvirt-python)
 * Generation all libvirt functions that use ~primitive types (eg. `int`, `const char *`) or one of the generated types eg. (`virInterface`)
 
