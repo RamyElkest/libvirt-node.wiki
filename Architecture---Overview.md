@@ -36,12 +36,19 @@ In this document we a high level view of the processes involved.
     ];
     ```
 
+### Parser
+`parser.js` parses the libvirt api xmls
+
+* uses `xml2js` to convert libvirt apis to json
+* extracts functions and enums into separate objects
+* performs any preliminary modifications to the API (eg. adds interface name)
+
 ### Dispatcher
-`dispatcher.js` dispatches api entities (eg. functions/enums) to the respective descriptor.
+`dispatcher.js` dispatches api entities (eg. functions/enums) to the respective descriptors.
 
 * Initialises the a file descriptor per file
 * Assigns API entries to the respective descriptor
-* Closes the file descriptors
+* Closes the descriptors
 
 ### Descriptor
 `descriptors.js` handles file contents and configuration
