@@ -138,7 +138,7 @@ On a high level what has been done:
 ## What's pending
 Although this is a solid step in the right direction, there's still plenty to be done for this project.
 * sanitytest.js currently reports ~65% of functions have been generated. We need more work to get this closer to 100%.
-* Tested support for lxc and qemu APIs: The APIs are parsed and processed but not generated as the focus was on libvirt-api (should reuse most things).
+* Tested support for lxc and qemu APIs: The APIs are parsed and processed but not generated as the focus was on libvirt-api.
 * [Issues](https://github.com/RamyElkest/libvirt-node/issues) that have been raised need to be addressed.
-* It would be good to get it battle-tested before hitting `v1.0.0`. Through additional tests and additional users.
-* Some potentially beneficial future improvements like an Async API and typescript interface definitions.
+* It would be good to get it battle-tested before hitting `v1.0.0`. Through additional tests and additional users/contributors.
+* Some potentially beneficial future improvements like an async API and typescript interface definitions.
