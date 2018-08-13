@@ -128,11 +128,11 @@ I've included it here for convenience
 On a high level what has been done:
 * Some [initial research](https://github.com/RamyElkest/libvirt-node/wiki/Design-Decisions:-NodeJS-Binding-API) to decide on the direction to move in
 * A build system (Make integrated with npm) that checks libvirt dependencies, compiles, runs tests, etc.
-* Continuous integration on travis-ci to validate builds / pull requires
+* Continuous integration on travis-ci to validate builds / pull requests
 * sanitytest.js to report the API coverage
 * Framework in place to easily override default implementation with a handwritten one
-* We generate all enums at library level (similar to libvirt-python)
-* We generate all libvirt functions that use ~primitive types (eg. `int`, `const char *`) or one of the generated types eg. (`virInterface`)
+* Generation of all enums at library level (similar to libvirt-python)
+* Generation all libvirt functions that use ~primitive types (eg. `int`, `const char *`) or one of the generated types eg. (`virInterface`)
 
 
 ## What's pending
