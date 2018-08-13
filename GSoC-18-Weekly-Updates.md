@@ -2,10 +2,19 @@ This page details a summary of the activities undertaken for each week.
 
 ***
 
+### Week 12 (Aug 6)
+* Added [README.md](https://github.com/RamyElkest/libvirt-node/blob/master/README.md)
+* [Migrated tests to mocha and added some for reference](https://github.com/RamyElkest/libvirt-node/pull/28)
+* Published [libvirt-node](https://www.npmjs.com/package/libvirt-node) on npm!
+* Created [GSoC Summary](https://github.com/RamyElkest/libvirt-node/wiki/GSoC-Summary) for final submission.
+
+***
+
 ### Week 12 (July 30)
 * [Added sanitytest.js](https://github.com/RamyElkest/libvirt-node/pull/23) to track implemented function count
 * We now [generate all enums](https://github.com/RamyElkest/libvirt-node/pull/25)
 * Added support for [vir.*ListAll.* functions](https://github.com/RamyElkest/libvirt-node/pull/24)
+* [Whitelist all libvirt functions](https://github.com/RamyElkest/libvirt-node/pull/26) (failing functions are commented out with the error)
 
 ***
 
