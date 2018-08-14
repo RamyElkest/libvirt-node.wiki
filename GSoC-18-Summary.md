@@ -127,12 +127,15 @@ I've included it here for convenience
 
 On a high level what has been done:
 * Some [initial research](https://github.com/RamyElkest/libvirt-node/wiki/Design-Decisions:-NodeJS-Binding-API) to decide on the direction to move in
-* A build system (Make integrated with npm) that checks libvirt dependencies, compiles, runs tests, etc.
-* Continuous integration on travis-ci to validate builds / pull requests
-* sanitytest.js to report the API coverage
+* A [build system](https://github.com/RamyElkest/libvirt-node/blob/gsoc18/Makefile) (Make integrated with npm) that checks libvirt dependencies, compiles, runs tests, etc.
+* [Continuous integration](https://travis-ci.com/RamyElkest/libvirt-node) via travis-ci to validate builds / pull requests
+* [sanitytest.js](https://github.com/RamyElkest/libvirt-node/blob/gsoc18/tools/sanitytest.js) to report the API coverage
 * Framework in place to easily override default implementations with a handwritten one
+* Sample [tests](https://github.com/RamyElkest/libvirt-node/tree/gsoc18/test) for usage and sanity
+* High level [documentation](https://github.com/RamyElkest/libvirt-node/wiki) on architecture and build process
 * Generation of all enums at library level (similar to libvirt-python)
-* Generation all libvirt functions that use ~primitive types (eg. `int`, `const char *`) or one of the generated types eg. (`virInterface`)
+* Generation of all libvirt functions that use ~primitive types (eg. `int`, `const char *`) or one of the generated types eg. (`virInterface`)
+* [published](https://www.npmjs.com/package/libvirt-node) npm module
 
 
 ## What's pending
@@ -140,5 +143,5 @@ Although this is a solid step in the right direction, there's still plenty to be
 * sanitytest.js currently reports ~65% of functions have been generated. We need more work to get this closer to 100%.
 * Tested support for lxc and qemu APIs: The APIs are parsed and processed but not generated as the focus was on libvirt-api.
 * [Issues](https://github.com/RamyElkest/libvirt-node/issues) that have been raised need to be addressed.
-* It would be good to get it battle-tested before hitting `v1.0.0`. Through additional tests and additional users/contributors.
+* It would be good to get it battle-tested before hitting `v1.0.0` through additional tests and additional users/contributors.
 * Some potentially beneficial future improvements like an async API and typescript interface definitions.
